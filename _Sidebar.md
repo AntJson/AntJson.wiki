@@ -3,6 +3,7 @@
   - Static
 - API Reference
   - C++
+    - [Types reference](https://github.com/AntJson/AntJson/wiki/CPP-Types-reference)
     - [Functions reference](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference)
       - [AntJson](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antjson)
       - [AntValue](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antvalue)
