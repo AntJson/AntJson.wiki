@@ -3,5 +3,6 @@
   - Static
 - API Reference
   - C++
+    - [Functions reference](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference)
     - Flexible
     - Static
