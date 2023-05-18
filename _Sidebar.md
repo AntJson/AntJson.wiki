@@ -2,5 +2,6 @@
   - Flexible
   - Static
 - API Reference
-  - C
   - C++
+    - Flexible
+    - Static
