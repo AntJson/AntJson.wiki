@@ -1,6 +1,6 @@
-- Two usage styles
-  - Flexible
-  - Static
+- [Two usage styles](https://github.com/AntJson/AntJson/wiki/Two-usage-styles)
+  - [Static](https://github.com/AntJson/AntJson/wiki/Two-usage-styles#static)
+  - [Flexible](https://github.com/AntJson/AntJson/wiki/Two-usage-styles#flexible)
 - API Reference
   - C++
     - [Types reference](https://github.com/AntJson/AntJson/wiki/CPP-Types-reference)
@@ -11,5 +11,4 @@
         - [Array with primitive children type](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#array-with-primitives)
       - [AntStruct](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstruct)
       - [AntStructArray](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstructarray)
-    - Flexible
-    - Static
+      - [AntUtilsDefine](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antutilsdefine)
