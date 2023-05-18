@@ -57,7 +57,7 @@ AntJson(
 ```
 
 ###### From JSON:
-```json
+```json5
 {
 	"first_name": "SayMyName", // "first_name" -> Account.username
 	"last_name": "Empty"       // It won't cause we didn't decorated this field
@@ -88,7 +88,7 @@ AntJson(
 ```
 
 ###### From JSON:
-```json
+```json5
 {
 	"cookies": ["1", "2", "3"] // "cookies" -> Cookies.data
 }
@@ -96,7 +96,7 @@ AntJson(
 
 ### AntStruct
 Describes field as nested struct.
-> Both of structures shold be described with macro decorators
+> Both of structures should be described with macro decorators
 
 ###### Reference:
 ```c++
@@ -128,11 +128,11 @@ AntJson(
 )
 ```
 This is correct decoration for unpacking JSON object like this:
-```json
+```json5
 {
-	"id": "43895JKLHR78ewn",       // -> Account.ID
-	"password": "IghY73jsd9e",     // -> Account.password
-	"information": {               //
+	"id": "43895JKLHR78ewn",           // -> Account.ID
+	"password": "IghY73jsd9e",         // -> Account.password
+	"information": {                   //
 		"first_name": "SayMyName", // -> Account.userData.firstName
 		"last_name": "Emptyness"   // -> Account.userData.firstName
 	}
@@ -166,15 +166,15 @@ AntJson(
 )
 ```
 This is the correct description for JSON like this:
-```json
+```json5
 {
-	"region": "US",                      // -> Customers.region
-	"users": [                           //
-		{                                //
+	"region": "US",                              // -> Customers.region
+	"users": [                                   //
+		{                                    //
 			"name": "John",              //  -> Customers.users[0].name
 			"desc": "He likes pineapple" //  -> Customers.users[0].description
-		},                               //
-		{                                //
+		},                                   //
+		{                                    //
 			"name": "Nick",              //  -> Customers.users[1].name
 			"desc": "Old man"            //  -> Customers.users[1].description
 		}
