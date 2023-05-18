@@ -181,3 +181,31 @@ This is the correct description for JSON like this:
 	]
 }
 ```
+### AntUtilsDefine
+###### Reference:
+```c++
+AntUtilsDefine(structType)
+```
+###### Example:
+```c++
+struct Account {
+	AntUtilsDefine(Account);
+}
+```
+
+This macro will be expanded to code in `Static` mode:
+```c++
+struct Account {
+	explicit Account(const std::string& json);  
+	static int isEqualScheme(const std::string& json);
+}
+```
+And in `Flexible` mode:
+```c++
+struct Account {
+	explicit Account(const std::string& json);  
+	static int isEqualScheme(const std::string& json);
+	static int fromJson(Ant::JsonNode* source, Account* dest);  
+	static inline Ant::JsonNode* toJsonScheme();
+}
+```
