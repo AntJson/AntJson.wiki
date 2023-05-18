@@ -94,7 +94,7 @@ AntJson(
 > Note: if you use the macro function below don't forget to define default constructor: 
 > `MyStruct() = default;`
 
-All this logic of declaration is hidded in `[AntUtilsDefine](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antutilsdefine)` macro. To not write constructors and other functions just use `AntUtilsDefine(structType)` and it will be expanded to:
+All this logic of declaration is hidded in [AntUtilsDefine](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antutilsdefine) macro. To not write constructors and other functions just use `AntUtilsDefine(structType)` and it will be expanded to:
 ###### Static style
 ```c++
 //
