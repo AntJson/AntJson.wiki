@@ -4,5 +4,11 @@
 - API Reference
   - C++
     - [Functions reference](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference)
+      - [AntJson](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antjson)
+      - [AntValue](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antvalue)
+        - [Primitive type](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#primitive-type)
+        - [Array with primitive children type](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#array-with-primitives)
+      - [AntStruct](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstruct)
+      - [AntStructArray](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstructarray)
     - Flexible
     - Static
