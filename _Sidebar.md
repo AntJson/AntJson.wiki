@@ -12,5 +12,3 @@
       - [AntStruct](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstruct)
       - [AntStructArray](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antstructarray)
       - [AntUtilsDefine](https://github.com/AntJson/AntJson/wiki/CPP-Functions-reference#antutilsdefine)
-    - Flexible
-    - Static
